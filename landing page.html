@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Landing Page | CodSoft</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#116;
+}
+
+/* Navbar */
+nav{
+    background:#1f3c388;
+    padding:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+nav h2{
+    color:white;
+    margin:0;
+}
+nav a{
+    color:white;
+    margin:0 10px;
+    text-decoration:none;
+}
+
+/* Hero */
+.hero{
+    background:white;
+    padding:50px 20px;
+    text-align:center;
+}
+.hero h1{
+    color:#1f3c88;
+}
+.hero p{
+    max-width:800px;
+    margin:auto;
+    line-height:1.6;
+}
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    background:#1f3c88;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+.btn:hover{
+    background:#162b63;
+}
+
+/* Sections */
+section{
+    padding:40px 20px;
+}
+.title{
+    text-align:center;
+    color:#1f3c88;
+}
+
+/* Features */
+.features{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+.box{
+    background:white;
+    width:250px;
+    padding:20px;
+    border-radius:8px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+    text-align:center;
+}
+.box:hover{
+    transform:scale(1.05);
+}
+
+/* Services */
+.services{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+/* Testimonials */
+.testimonial{
+    background:white;
+    padding:20px;
+    max-width:600px;
+    margin:20px auto;
+    border-left:5px solid #1f3c88;
+}
+
+/* Contact */
+form{
+    max-width:500px;
+    margin:auto;
+}
+input,textarea{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+}
+button{
+    background:#1f3c88;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+}
+
+/* Footer */
+footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+    nav{
+        flex-direction:column;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+<h2>CodSoft</h2>
+<div>
+<a href="#">Home</a>
+<a href="#">Features</a>
+<a href="#">Services</a>
+<a href="#">Contact</a>
+</div>
+</nav>
+
+<!-- Hero -->
+<div class="hero">
+<h1>Web Development Landing Page</h1>
+<p>
+This landing page is designed as part of the CodSoft Web Development Internship.
+It showcases clean UI, responsiveness, and structured HTML & CSS.
+</p>
+<a href="#" class="btn">Get Started</a>
+</div>
+
+<!-- Features -->
+<section>
+<h2 class="title">Key Features</h2>
+<div class="features">
+<div class="box">
+<h3>HTML</h3>
+<p>Structured and semantic markup.</p>
+</div>
+<div class="box">
+<h3>CSS</h3>
+<p>Styled layout with hover effects.</p>
+</div>
+<div class="box">
+<h3>Responsive</h3>
+<p>Mobile-friendly design.</p>
+</div>
+</div>
+</section>
+
+<!-- Services -->
+<section>
+<h2 class="title">Our Services</h2>
+<div class="services">
+<div class="box">
+<h3>Web Design</h3>
+<p>Creative and modern designs.</p>
+</div>
+<div class="box">
+<h3>Development</h3>
+<p>Clean and optimized code.</p>
+</div>
+<div class="box">
+<h3>Support</h3>
+<p>24/7 technical assistance.</p>
+</div>
+</div>
+</section>
+
+<!-- Testimonials -->
+<section>
+<h2 class="title">Testimonials</h2>
+<div class="testimonial">
+<p>"This internship helped me improve my HTML and CSS skills significantly."</p>
+<b>– Student Intern</b>
+</div>
+</section>
+
+<!-- Contact -->
+<section>
+<h2 class="title">Contact Us</h2>
+<form>
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea rows="4" placeholder="Your Message"></textarea>
+<button type="submit">Send Message</button>
+</form>
+</section>
+
+<!-- Footer -->
+<footer>
+<p>© 2026 Pragna Peerla | CodSoft Internship</p>
+</footer>
+
+</body>
+</html>

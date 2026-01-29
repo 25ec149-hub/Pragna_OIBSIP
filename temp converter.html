@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Temperature Converter</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #1e272e;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            background: #2f3640;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            width: 300px;
+        }
+
+        h1 {
+            margin-bottom: 20px;
+        }
+
+        input, select, button {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: none;
+        }
+
+        button {
+            background: #00a8ff;
+            color: white;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #0097e6;
+        }
+
+        #result {
+            margin-top: 15px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Temperature Converter</h1>
+
+    <input type="number" id="tempInput" placeholder="Enter temperature">
+
+    <select id="unit">
+        <option value="celsius">Celsius</option>
+        <option value="fahrenheit">Fahrenheit</option>
+        <option value="kelvin">Kelvin</option>
+    </select>
+
+    <button onclick="convertTemp()">Convert</button>
+
+    <div id="result"></div>
+</div>
+
+<script>
+    function convertTemp() {
+        let temp = document.getElementById("tempInput").value;
+        let unit = document.getElementById("unit").value;
+        let result = document.getElementById("result");
+
+        if (temp === "") {
+            result.innerHTML = "⚠️ Please enter a temperature!";
+            return;
+        }
+
+        temp = Number(temp);
+        let output = "";
+
+        if (unit === "celsius") {
+            output = `
+                Fahrenheit: ${(temp * 9/5 + 32).toFixed(2)} °F <br>
+                Kelvin: ${(temp + 273.15).toFixed(2)} K
+            `;
+        } 
+        else if (unit === "fahrenheit") {
+            output = `
+                Celsius: ${((temp - 32) * 5/9).toFixed(2)} °C <br>
+                Kelvin: ${(((temp - 32) * 5/9) + 273.15).toFixed(2)} K
+            `;
+        } 
+        else {
+            output = `
+                Celsius: ${(temp - 273.15).toFixed(2)} °C <br>
+                Fahrenheit: ${((temp - 273.15) * 9/5 + 32).toFixed(2)} °F
+            `;
+        }
+
+        result.innerHTML = output;
+    }
+</script>
+
+</body>
+</html>
